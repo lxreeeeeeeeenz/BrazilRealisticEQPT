@@ -1,9 +1,9 @@
 """
-Sets DCDU and ROW/ROPS in livery.tlscfg to match the real aircraft,
-using the list in EQUIPAMENTOS_REAIS_BRASIL.txt. For the ToLiss A320 in X-Plane 12.
+Ajusta DCDU e ROW/ROPS no livery.tlscfg para ficar igual ao avião real,
+usando a lista em EQUIPAMENTOS_REAIS_BRASIL.txt. Para o ToLiss A320 no X-Plane 12.
 
-The ROWROPS mod only works on ToLiss A320 v1.2.1 build 1659, genuine copies.
-This tool does not check whether your copy is genuine.
+O mod ROWROPS só funciona no ToLiss A320 v1.2.1 build 1659, em cópias originais.
+Este programa não verifica se a sua cópia é original.
 """
 
 import hashlib
